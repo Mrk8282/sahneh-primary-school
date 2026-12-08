@@ -8,9 +8,12 @@ const links = [{ id: "home", name: "خانه", url: "/" }, { id: "grades", name:
   { id: "guide", name: "همیار هوشمند", url: "/#guide" }, { id: "about", name: "درباره ما", url: "/#about" }];
 
 export function Brand() {
+  const isHome = usePathname() === "/";
   return <a className="brand" href="/" aria-label="خانهٔ آموزش و پرورش شهرستان صحنه">
     <img src="/favicon.svg" width="45" height="45" alt="" />
-    <span><strong>آموزش و پرورش</strong><small>شهرستان صحنه</small></span>
+    <span><strong>آموزش و پرورش</strong><small>شهرستان صحنه</small>
+      {isHome && <small>مدیریت دبستان شاهد امام حسین(ع)</small>}
+    </span>
   </a>;
 }
 
