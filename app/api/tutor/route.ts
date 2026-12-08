@@ -3,6 +3,7 @@ import { replyTo, type HistoryLine } from "@/lib/tutor";
 import { tutorKey } from "@/lib/tutor-config";
 
 export const dynamic = "force-dynamic";
+export const runtime = "nodejs";
 const maxBytes = 24000;
 const respond = (body:object,status=200) => Response.json(body,{status,headers:{"Cache-Control":"private, no-store","X-Content-Type-Options":"nosniff"}});
 async function readBody(req:Request) {

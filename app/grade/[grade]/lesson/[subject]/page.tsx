@@ -6,6 +6,7 @@ import { lessonEntries } from "@/lib/material";
 import { tutorKey } from "@/lib/tutor-config";
 
 export const dynamic = "force-dynamic";
+export const runtime = "nodejs";
 type Params = {params:Promise<{grade:string;subject:string}>};
 export async function generateMetadata({params}:Params) {
   const {grade,subject} = await params;
